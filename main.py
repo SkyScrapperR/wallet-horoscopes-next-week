@@ -10,12 +10,13 @@ import os
 import sys
 
 LINE = (
-    # Classic horoscope voice ("The stars say...") with a two-beat turn:
-    # the first sentence promises the dip-buy every degen plans, the
-    # second undercuts it — the dip has a basement, so the fall is not
-    # over. Painfully true of a real wallet week, in fresh phrasing.
-    "The stars say you'll buy the dip next week. "
-    "They also say the dip has a basement."
+    # Horoscope voice ("The stars say...") with a lived-in scene instead
+    # of a one-note pun: the 3am chart check the tired degen judge does
+    # himself, the whispered self-promise, and the punchline — he buys it
+    # anyway, at 3am, like always. Painfully true of a real wallet week:
+    # the joke is the behaviour, not stock "buy the dip" slang.
+    "The stars say next week you'll check the chart at 3am, whisper "
+    "'one more dip,' and buy it anyway."
 )
 
 
