@@ -10,13 +10,22 @@ import os
 import sys
 
 LINE = (
-    # Horoscope voice ("The stars say...") with a lived-in scene instead
-    # of a one-note pun: the 3am chart check the tired degen judge does
-    # himself, the whispered self-promise, and the punchline — he buys it
-    # anyway, at 3am, like always. Painfully true of a real wallet week:
-    # the joke is the behaviour, not stock "buy the dip" slang.
-    "The stars say next week you'll check the chart at 3am, whisper "
-    "'one more dip,' and buy it anyway."
+    # A two-beat reversal instead of the live line's single 3am scene:
+    # sell, watch it pump, buy it back higher -- the canonical degen
+    # pain -- closed by "The stars warned you". Other candidates
+    # scored and rejected: "call it strategy" (stock astrology +
+    # stock slang, criterion 5); "moon is in Gas Fees" (fresh blend,
+    # but "you'll make three" is unclear); "diamond hands" (stock
+    # slang); "check the price 40 times, change nothing" (fresh pain,
+    # but the closer is a feeling, not a punchline). Scored against the
+    # live line ("...check the chart at 3am, whisper 'one more dip,'
+    # and buy it anyway"): this one wins "painfully true" by a hair,
+    # the live line wins freshness of phrasing ("whisper 'one more
+    # dip'" is fresher than the well-worn sell-low-buy-high), so the
+    # two are a toss-up -- NOT clearly better, NOT submitted; the
+    # live entry stands.
+    "Next week you'll finally sell \u2014 right before it pumps 40%, "
+    "then buy it back higher. The stars warned you."
 )
 
 
