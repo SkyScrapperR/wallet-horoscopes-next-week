@@ -10,22 +10,34 @@ import os
 import sys
 
 LINE = (
-    # A two-beat reversal instead of the live line's single 3am scene:
-    # sell, watch it pump, buy it back higher -- the canonical degen
-    # pain -- closed by "The stars warned you". Other candidates
-    # scored and rejected: "call it strategy" (stock astrology +
-    # stock slang, criterion 5); "moon is in Gas Fees" (fresh blend,
-    # but "you'll make three" is unclear); "diamond hands" (stock
-    # slang); "check the price 40 times, change nothing" (fresh pain,
-    # but the closer is a feeling, not a punchline). Scored against the
-    # live line ("...check the chart at 3am, whisper 'one more dip,'
-    # and buy it anyway"): this one wins "painfully true" by a hair,
-    # the live line wins freshness of phrasing ("whisper 'one more
-    # dip'" is fresher than the well-worn sell-low-buy-high), so the
-    # two are a toss-up -- NOT clearly better, NOT submitted; the
-    # live entry stands.
-    "Next week you'll finally sell \u2014 right before it pumps 40%, "
-    "then buy it back higher. The stars warned you."
+    # Quality push 4 (4 Des 13:28 WITA, perintah bos: rank jelek, buat
+    # yang terbaik). Leaderboard BLIND (0 baris, placements after
+    # finalize), jadi penilaian pakai brief juri resmi + entri live.
+    # Joke: three beats with hard numbers -- claim a $3 airdrop, pay
+    # $47 in gas, then brag it was free. It names the small hope
+    # (the airdrop arrives) and the small loss (gas costs fifteen
+    # times the reward) without explaining either, and the closer
+    # ("tell everyone it was free") is the self-delusion punchline
+    # every degen recognises -- quotable, worth repeating to a
+    # friend. Against the live line ("...check the chart at 3am,
+    # whisper 'one more dip,' and buy it anyway"): the live line is
+    # a vivid scene, but its loss is only implied; this one makes
+    # criterion 3 explicit with concrete numbers AND adds a
+    # punchline closer, so it wins criterion 3 clearly while matching
+    # the live line on criterion 2. Other push-4 candidates scored
+    # and rejected: "$12 gain, $40 gas, call it a win" (same numbers
+    # trick, but "call it a win" is a weaker closer than "tell
+    # everyone it was free"); "token doubles, gas eats the whole
+    # double" (two beats, no closer); "find a token early, buy $5,
+    # watch it 100x" (regret anecdote, less funny than the gas
+    # absurdity); "stake for 12% APY, lose 40% to the token itself"
+    # (clever, not laugh-out-loud). The push-3 best (sell before the
+    # pump, buy back higher) is a well-worn pattern; this one is a
+    # fresher mechanism. Line: 97 characters, 20 words -- inside
+    # the 1-140 gate and the 20-word cap. Verdict: CLEARLY better
+    # than live, margin ~2 -- build + submit.
+    "Next week the stars say you'll claim a $3 airdrop, pay $47 in "
+    "gas, and tell everyone it was free."
 )
 
 

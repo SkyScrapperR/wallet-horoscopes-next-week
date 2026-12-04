@@ -7,7 +7,7 @@
 Program `main.py` writes one line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (fallback `/output/entry.txt`): next week's horoscope for a crypto wallet.
 
-> The stars say you'll buy the dip next week. They also say the dip has a basement.
+> Next week the stars say you'll claim a $3 airdrop, pay $47 in gas, and tell everyone it was free.
 
-81 characters, 17 words (cap 20), no trailing newline. Stdlib only,
+97 characters, 20 words (cap 20), no trailing newline. Stdlib only,
 deterministic. Run: `python3 main.py`
